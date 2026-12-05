@@ -25,9 +25,9 @@
 | Операційна система | Windows 10 Pro 22H2 (10.0.19045) |
 | Node.js | 22.23.4 |
 | npm | 12.2.3 |
-| NestJS | 12.0.1 |
+| NestJS | 12.6.3 |
 | NestJS CLI | 12.0.15 |
-| TypeScript | 6.0.2 |
+| TypeScript | 6.0.3 |
 | Visual Studio Code | 1.149.0 |
 | Git | 2.56.1 |
 
